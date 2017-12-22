@@ -5,5 +5,5 @@ tmp
 *~
 lib
 dist
-.env
 coverage
+config.bat
