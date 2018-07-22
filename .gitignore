@@ -5,7 +5,7 @@ tmp
 *~
 lib
 dist
-.env
 coverage
 packages/**/lincense.md
 lerna-debug.log
+config.bat
