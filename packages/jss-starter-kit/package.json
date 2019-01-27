@@ -36,13 +36,14 @@
     "css-in-js"
   ],
   "scripts": {
-    "build": "node ../../scripts/build.js",
+    "build": "node init && node ../../scripts/build.js",
     "check-snapshot": "node ../../scripts/match-snapshot.js"
   },
   "dependencies": {
     "jss": "10.0.0-alpha.9",
     "jss-plugin-cache": "10.0.0-alpha.9",
     "jss-plugin-isolate": "10.0.0-alpha.9",
-    "jss-preset-default": "10.0.0-alpha.9"
+    "jss-preset-default": "10.0.0-alpha.9",
+    "react-jss": "10.0.0-alpha.9"
   }
 }

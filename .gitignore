@@ -4,8 +4,8 @@ npm-debug.log
 tmp
 *~
 dist
-.env
 coverage
 lerna-debug.log
 yarn-error.log
 .idea
+config.bat
