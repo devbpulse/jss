@@ -30,7 +30,7 @@
     "default"
   ],
   "scripts": {
-    "build": "node ../../scripts/build.js",
+    "build": "node init && node ../../scripts/build.js",
     "check-snapshot": "node ../../scripts/match-snapshot.js"
   },
   "dependencies": {
